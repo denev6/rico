@@ -4,7 +4,7 @@
 
 [Rico](https://rico-v1.vercel.app/) is a service that lets you **create your own research homepage in 10 minutes — no coding or design skills needed**.
 
-> v0.1.0: [rico-v1.vercel.app](https://rico-v1.vercel.app/)
+> v0.1.1: [rico-v1.vercel.app](https://rico-v1.vercel.app/)
 
 ![preview](/assets/demo-home-en.webp)
 
@@ -46,13 +46,10 @@ Rico is built exclusively for **researchers**, so you just fill in the fields th
 
 ## 🎨 Theme Preview
 
-![](/assets/demo-light-blue.webp)
-
-![](/assets/demo-light-grey.webp)
-
-![](/assets/demo-dark-blue.webp)
-
-![](/assets/demo-dark-grey.webp)
+| | Blue | Grey |
+| --- | --- | --- |
+| Light | ![](/assets/demo-light-blue.webp) | ![](/assets/demo-light-grey.webp) |
+| Dark | ![](/assets/demo-dark-blue.webp) | ![](/assets/demo-dark-grey.webp) |
 
 ## 🤔 Q&A
 

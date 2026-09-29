@@ -4,9 +4,9 @@
 
 [Rico](https://rico-v1.vercel.app/)는 코딩이나 디자인 지식이 없어도 **나만의 연구자 홈페이지를 10분 안에 만들 수 있는 서비스**예요.
 
-> v0.1.0: [rico-v1.vercel.app](https://rico-v1.vercel.app/)
+> v0.1.1: [rico-v1.vercel.app](https://rico-v1.vercel.app/)
 
-![preview](/assets/demo-home-kr.webp)
+![preview](/assets/demo-home-ko.webp)
 
 ## 🌟 Rico는 왜 필요할까요?
 
@@ -46,13 +46,10 @@ Rico는 오직 **'연구자'** 에게만 집중해서, 꼭 필요한 항목들�
 
 ## 🎨 테마 미리보기
 
-![](/assets/demo-light-blue.webp)
-
-![](/assets/demo-light-grey.webp)
-
-![](/assets/demo-dark-blue.webp)
-
-![](/assets/demo-dark-grey.webp)
+| | 블루 | 그레이 |
+| --- | --- | --- |
+| 라이트 | ![](/assets/demo-light-blue.webp) | ![](/assets/demo-light-grey.webp) |
+| 다크 | ![](/assets/demo-dark-blue.webp) | ![](/assets/demo-dark-grey.webp) |
 
 ## 🤔 Q&A
 
